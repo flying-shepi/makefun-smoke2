@@ -1,6 +1,6 @@
 [![make.fun](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
-[![rank](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/flying-shepi/makefun-smoke-rank.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
-[![reward](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/flying-shepi/makefun-smoke-reward.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
+[![rank](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/flying-shepi/makefun-smoke2/rank.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
+[![reward](https://make.fun/badge/u-bryanphan-smoke-detector-restaurant-review-39152b5f/flying-shepi/makefun-smoke2/reward.svg)](https://make.fun/bounty/u-bryanphan-smoke-detector-restaurant-review-39152b5f?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-smoke-detector-restaurant-review-39152b5f)
 
 # Smoke Detector Restaurant Review
 
