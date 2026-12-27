@@ -5,14 +5,16 @@ import os
 MESSAGE = "2/5: Seated above party table; service heard my chirp and took a bow, mistaking it for applause. I need a battery, not an encore."
 
 def main():
-    assert len(MESSAGE) <= 180, f"MESSAGE too long: {len(MESSAGE)} chars"
+    if len(MESSAGE) > 180:
+        raise ValueError("MESSAGE exceeds 180 characters")
+
     print(MESSAGE)
 
     output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "")
     if output_dir:
         os.makedirs(output_dir, exist_ok=True)
-        entry_path = os.path.join(output_dir, "entry.txt")
-        with open(entry_path, "w", encoding="utf-8") as f:
+        output_path = os.path.join(output_dir, "entry.txt")
+        with open(output_path, "w", encoding="utf-8") as f:
             f.write(MESSAGE)
 
 

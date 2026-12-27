@@ -4,18 +4,6 @@
 
 # Smoke Detector Restaurant Review
 
-">>> 2/5: Seated above party table; service heard my chirp and took a bow, mistaking it for applause. I need a battery, not an Encore. (82 characters)
+Why it works: The smoke detector's chirp mimicking applause plays on how we automatically applaud what we don't understand. The review subtly critiques the habit of responding to signals we misinterpret, while the final line delivers a literal punchline—the detector actually needs a battery, not an encore.
 
-A kitchen smoke detector writes a one-line restaurant review from its perspective. It chirps during a meal, restaurant staff mistake it for applause, and it deadpans that it needs a battery—not an encore. The review fits on a single line, 82 characters, well under the 180-character limit. The humor comes from the unexpected perspective—a smoke detector chirping during a meal, staff mistaking it for applause, and the detector's deadpan demand for a battery instead of an encore.
-
-## How to run
-
-```bash
-python3 main.py
-```
-
-To generate the entry.txt output file:
-
-```bash
-MAKEFUN_OUTPUT_DIR=/tmp/smoke-out python3 main.py
-```
+> 129 characters - 2/5: Seated above party table; service heard my chirp and took a bow, mistaking it for applause. I need a battery, not an encore. Run: python3 main.py
